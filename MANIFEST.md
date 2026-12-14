@@ -1,0 +1,32 @@
+# 模块加载索引
+版本：v2.0.0 候选版。每轮必读 AGENTS.md、MANIFEST.md、core/*、私有配置及当前 workflow。按流程在相应阶段实际读取 skills/* 和 templates/*。初始化、恢复、审计、复盘、停止各读对应 workflow。以下为完整模块清单：
+
+- AGENTS.md
+- CHANGELOG.md
+- README.md
+- core/constitution.md
+- core/creative-principles.md
+- core/permissions.md
+- examples/sample-delivery.md
+- examples/workbench-config.md
+- skills/asset-management.md
+- skills/character-design.md
+- skills/game-design.md
+- skills/ideation.md
+- skills/image-generation.md
+- skills/quality-control.md
+- skills/relationship-design.md
+- skills/research.md
+- skills/visual-design.md
+- templates/character-bible.md
+- templates/creative-record.md
+- templates/image-prompts.md
+- templates/project-document.md
+- templates/quality-checklist.md
+- templates/run-report.md
+- workflows/audit.md
+- workflows/initialize.md
+- workflows/production.md
+- workflows/recovery.md
+- workflows/review.md
+- workflows/shutdown.md
