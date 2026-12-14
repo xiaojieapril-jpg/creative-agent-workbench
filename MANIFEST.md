@@ -3,6 +3,7 @@
 
 - AGENTS.md
 - CHANGELOG.md
+- MANIFEST.md
 - README.md
 - core/constitution.md
 - core/creative-principles.md
