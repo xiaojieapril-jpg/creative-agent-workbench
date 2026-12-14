@@ -1,5 +1,5 @@
 # 模块加载索引
-版本：v2.0.0 候选版。每轮必读 AGENTS.md、MANIFEST.md、core/*、私有配置及当前 workflow。按流程在相应阶段实际读取 skills/* 和 templates/*。初始化、恢复、审计、复盘、停止各读对应 workflow。以下为完整模块清单：
+版本：v2.1.0 候选版。每轮必读 AGENTS.md、MANIFEST.md、core/*、私有配置及当前 workflow。按流程在相应阶段实际读取 skills/* 和 templates/*。初始化、恢复、审计、复盘、停止各读对应 workflow。生成阶段必读 workflows/isolated-rendering.md 与对应 workers 模块；验收及归档分别读取其 Worker 规范。以下为完整模块清单：
 
 - AGENTS.md
 - CHANGELOG.md
@@ -30,3 +30,10 @@
 - workflows/recovery.md
 - workflows/review.md
 - workflows/shutdown.md
+- workers/story-image.md
+- workers/character-a.md
+- workers/character-b.md
+- workers/game-image.md
+- workers/image-inspector.md
+- workers/archive-worker.md
+- workflows/isolated-rendering.md
